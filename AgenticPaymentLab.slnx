@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/appHost/">
+    <File Path="appHost/apphost.cs" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AgenticPaymentLab.CardNetwork/AgenticPaymentLab.CardNetwork.csproj" />
+    <Project Path="src/AgenticPaymentLab.Contracts/AgenticPaymentLab.Contracts.csproj" />
+    <Project Path="src/AgenticPaymentLab.Gateway/AgenticPaymentLab.Gateway.csproj" />
+    <Project Path="src/AgenticPaymentLab.Issuer/AgenticPaymentLab.Issuer.csproj" />
+    <Project Path="src/AgenticPaymentLab.Merchant/AgenticPaymentLab.Merchant.csproj" />
+    <Project Path="src/AgenticPaymentLab.ServiceDefaults/AgenticPaymentLab.ServiceDefaults.csproj" Id="c7d1e7ff-b0ad-42a8-9220-75ae6a08abef" />
+    <Project Path="src/AgenticPaymentLab.ShoppingAgent/AgenticPaymentLab.ShoppingAgent.csproj" />
+    <Project Path="src/AgenticPaymentLab.WebBotAuth/AgenticPaymentLab.WebBotAuth.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgenticPaymentLab.Tests/AgenticPaymentLab.Tests.csproj" />
+  </Folder>
+</Solution>
